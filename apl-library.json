@@ -1,0 +1,20 @@
+{
+  "name": "jiwer",
+  "package": "jiwer",
+  "version": "1.0.0",
+  "title": "مكتبة jiwer — مكتبة jiwer للغة APL للغة APL",
+  "description": "مكتبة jiwer للغة APL. كلمات عربية للغة APL تلف حزمة jiwer.",
+  "entry": "jiwer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jiwer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jiwer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jiwer"
+}
