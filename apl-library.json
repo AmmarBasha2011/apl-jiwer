@@ -3,7 +3,7 @@
  "package": "jiwer",
  "version": "1.0.0",
  "title": "مكتبة jiwer للغة APL",
- "description": "مكتبة jiwer للغة APL. كلمات عربية للغة APL تلف حزمة jiwer.",
+ "description": "تقييم تحويل الكلام إلى نص بأسماء عربية: حساب الأخطاء ومحاذاة الكلمات.",
  "entry": "jiwer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
